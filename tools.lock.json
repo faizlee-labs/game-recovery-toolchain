@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "1",
+  "generatedAt": "2026-07-07",
+  "owner": "faizlee-labs",
+  "policy": {
+    "vendorThirdPartySource": false,
+    "commitDownloadedBinaries": false,
+    "commitRecoveredGameAssets": false,
+    "commitEncryptionKeys": false
+  },
+  "tools": [
+    {
+      "id": "gdsdecomp",
+      "name": "GDRETools / gdsdecomp",
+      "purpose": "Godot PCK listing, recovery, and GDScript bytecode decompilation.",
+      "upstream": "https://github.com/GDRETools/gdsdecomp",
+      "mirror": "https://github.com/faizlee-labs/gdsdecomp",
+      "defaultBranch": "master",
+      "pinnedCommit": "b7aba36b435aa3bd5fd7f8c1d8079ecce0c2dd99",
+      "license": "MIT",
+      "release": {
+        "tag": "v2.6.0-beta.4",
+        "url": "https://github.com/GDRETools/gdsdecomp/releases/tag/v2.6.0-beta.4",
+        "assets": [
+          {
+            "platform": "windows",
+            "name": "GDRE_tools-v2.6.0-beta.4-windows.zip",
+            "url": "https://github.com/GDRETools/gdsdecomp/releases/download/v2.6.0-beta.4/GDRE_tools-v2.6.0-beta.4-windows.zip",
+            "sha256": "f3780089035594805b82afd5b853645134b78d6e5774a21c3074f62a6b8e0f85",
+            "size": 42384371
+          },
+          {
+            "platform": "linux",
+            "name": "GDRE_tools-v2.6.0-beta.4-linux.zip",
+            "url": "https://github.com/GDRETools/gdsdecomp/releases/download/v2.6.0-beta.4/GDRE_tools-v2.6.0-beta.4-linux.zip",
+            "sha256": "9afa89bc67f0aaed8570f777e12f755bacc3bde2e518d3916fb8cfda3422120c",
+            "size": 35067408
+          },
+          {
+            "platform": "macos",
+            "name": "GDRE_tools-v2.6.0-beta.4-macos.zip",
+            "url": "https://github.com/GDRETools/gdsdecomp/releases/download/v2.6.0-beta.4/GDRE_tools-v2.6.0-beta.4-macos.zip",
+            "sha256": "5826d0dd837add2e9910a9364309b603b76bd8f84fc73fffd8f73e9beebf0915",
+            "size": 70934429
+          }
+        ]
+      }
+    },
+    {
+      "id": "keydot",
+      "name": "KeyDot",
+      "purpose": "Static Godot script_encryption_key discovery helper.",
+      "upstream": "https://github.com/Titoot/KeyDot",
+      "mirror": "https://github.com/faizlee-labs/KeyDot",
+      "defaultBranch": "main",
+      "pinnedCommit": "503e9494e6de913db3b2877520500d986727d6b4",
+      "license": "MIT",
+      "release": {
+        "tag": "v1.0.3",
+        "url": "https://github.com/Titoot/KeyDot/releases/tag/v1.0.3",
+        "assets": [
+          {
+            "platform": "windows",
+            "name": "keydot.exe",
+            "url": "https://github.com/Titoot/KeyDot/releases/download/v1.0.3/keydot.exe",
+            "sha256": "048cd2db98af3d09612284bdebd7b4f899dfef085edce9f24d3d2b921248f326",
+            "size": 94720
+          }
+        ]
+      }
+    },
+    {
+      "id": "godot-aes-key-extractor",
+      "name": "Godot-AES-key-extractor",
+      "purpose": "Static AES key candidate scanning reference.",
+      "upstream": "https://github.com/Vealending/Godot-AES-key-extractor",
+      "mirror": "https://github.com/faizlee-labs/Godot-AES-key-extractor",
+      "defaultBranch": "main",
+      "pinnedCommit": "a117f2480006af5e9ce865f96e96e8eb9aeb646d",
+      "license": "unknown",
+      "release": null,
+      "notes": "No clear license detected through GitHub API. Treat as review-required before redistribution or code reuse."
+    },
+    {
+      "id": "gdke",
+      "name": "gdke",
+      "purpose": "Runtime Godot key extraction helper.",
+      "upstream": "https://github.com/char-ptr/gdke",
+      "mirror": "https://github.com/faizlee-labs/gdke",
+      "defaultBranch": "master",
+      "pinnedCommit": "a250c653d7b983ea8b22e6479686fba9fe8ffa5a",
+      "license": "unknown",
+      "release": {
+        "tag": "0.2.2",
+        "url": "https://github.com/char-ptr/gdke/releases/tag/0.2.2",
+        "assets": [
+          {
+            "platform": "windows",
+            "name": "release.zip",
+            "url": "https://github.com/char-ptr/gdke/releases/download/0.2.2/release.zip",
+            "sha256": "bb0dbaedcd4fd307d9c35f3530b73f55b6eb76846f6bb921e9cc28364533bf4a",
+            "size": 986616
+          }
+        ]
+      },
+      "notes": "No clear license detected through GitHub API. Keep as local troubleshooting reference unless license is reviewed."
+    },
+    {
+      "id": "godot-key-extract",
+      "name": "godot-key-extract",
+      "purpose": "Older runtime Godot key extraction library reference.",
+      "upstream": "https://github.com/char-ptr/godot-key-extract",
+      "mirror": "https://github.com/faizlee-labs/godot-key-extract",
+      "defaultBranch": "master",
+      "pinnedCommit": "0758cc7acdc6c2dd8ddd96ce2d2e72b142b45afa",
+      "license": "GPL-3.0",
+      "release": {
+        "tag": "2.0.1",
+        "url": "https://github.com/char-ptr/godot-key-extract/releases/tag/2.0.1",
+        "assets": [
+          {
+            "platform": "windows",
+            "name": "libgodot_key_extract.dll",
+            "url": "https://github.com/char-ptr/godot-key-extract/releases/download/2.0.1/libgodot_key_extract.dll",
+            "sha256": "bafa74237b5c9eeca427fc4c07e25fa497345a767df383292c7ade1b6b9aa806",
+            "size": 47621
+          }
+        ]
+      },
+      "notes": "GPL-3.0. Do not copy code into proprietary projects without a license review."
+    }
+  ]
+}
+

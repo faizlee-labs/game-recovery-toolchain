@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1",
+  "date": "2026-07-07",
+  "target": {
+    "name": "Backpack Battles",
+    "steamAppId": "2427700",
+    "buildId": "23778738",
+    "engine": "Godot 3.6.stable.custom_build.de2f0f147",
+    "localInstall": "F:\\SteamLibrary\\steamapps\\common\\Backpack Battles",
+    "localOutput": "E:\\work\\project\\packBattle"
+  },
+  "usedTools": [
+    {
+      "toolId": "gdsdecomp",
+      "version": "v2.6.0-beta.4",
+      "role": "PCK recovery and GDScript bytecode decompilation"
+    },
+    {
+      "toolId": "keydot",
+      "version": "v1.0.3",
+      "role": "Static Godot version and candidate key discovery"
+    },
+    {
+      "toolId": "gdke",
+      "version": "0.2.2",
+      "role": "Runtime extraction attempt; timed out in UDP callback phase"
+    }
+  ],
+  "result": {
+    "status": "reference recovered",
+    "gdFiles": 815,
+    "gdeFiles": 815,
+    "tscnFiles": 1025,
+    "totalFiles": 15335
+  },
+  "boundary": {
+    "commitRecoveredCode": false,
+    "commitRecoveredAssets": false,
+    "commitEncryptionKey": false,
+    "farmGodotUsage": "reference only"
+  }
+}
+
